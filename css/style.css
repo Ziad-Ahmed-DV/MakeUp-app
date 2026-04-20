@@ -1,0 +1,593 @@
+
+ * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+ }
+ body{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 7000px;
+ }
+ .head {
+    background-color: rgba(69, 61, 17, 0.711);
+    height: 50px;  width: 100%;
+    border-radius: 15px;
+    overflow: visible; 
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+.ihead{
+    float: left;
+    margin-top: 17;
+    margin-left: 30;
+}
+.i2head{
+    margin-top: 17px;
+    margin-left: -140px;
+}
+a{
+    text-decoration: none;
+    color: rgb(255, 253, 253);
+}
+.list{
+    float:right;
+    margin-right: 20px;
+}
+.list  li{
+    list-style:none;
+    display: inline-block;
+    float: left;
+    margin: 15px 20px;
+}
+.list  li  a:hover{
+    opacity: 0.5;
+}
+.text{
+    float: left;
+    margin-left: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    width: 150px; height: 30px;
+    padding: 5;
+}
+.dropdown-content{
+    width: 60px; height: 60px;
+    background-color: #fff;
+    opacity: 0;
+}
+.a1{
+    color: black;
+}
+.dropdown-content:hover{
+    opacity: 1;
+}
+/* ////////////////////////////////////////////////////////////////////// */
+.home-parent{
+position: relative;
+text-align: center;
+height: 100vh;
+}
+.home-overlay{
+    background-color:rgba(0, 0, 0, 0.422);
+    width: 100%; height: 100%;
+    position: absolute;
+    left:0; 
+    top: 0;
+}
+.home-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.home-h2{
+    font-size: 40;
+    letter-spacing: 1;
+    color: #fff;
+}
+.home-p{
+    font-size: 20px;
+    word-spacing: 1px;
+    margin: 15px 0px ;
+    color: rgb(213, 212, 212);
+}
+.home-p1{
+    border-radius: 8px;
+    width: 110px; height: 30px;
+    margin: 0px 3px;
+}
+.home-p1:hover{
+background-color: black;
+color: goldenrod;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.page2-parent{
+    text-align: center;
+    width: 100%;  height: 100vh;
+    background-color: #fff
+}
+.page2-h{
+    margin-top: 30px;
+    font-size: 40;
+    letter-spacing: 1px;
+}
+hr{
+    height: 5px; width: 100px;
+    background-color: black;
+    margin: auto;  
+}
+.page2-countaner{
+    width: 90%;  height: 60vh;
+    margin: auto;
+    overflow: auto;
+}
+.page2-div1 {
+    position: relative;
+    width: 30%;  height: 50%;
+    float: left;
+    border: 2px  solid  rgb(59, 45, 139);
+    margin-top: 40px;
+}
+.page2-i{
+    margin-top: 20;
+    font-size: 25;
+}
+.page2-h2{
+    margin-top: 30px;
+    font-size: 30;
+    letter-spacing: 1;
+}
+.page2-p{
+    margin: 20px 0px;
+}
+.page2-a{
+    color: blue;
+}
+.page2-div2{
+    margin: 40  5%;
+}
+.page2-div1::after{
+    content:" ";
+    position: absolute;
+width: 0;  height: 0;
+top: 0;
+left: 0;
+background-color: rgba(79, 71, 21, 0.232);
+}
+.page2-div1:hover::after{
+    width: 100%; height: 100%;
+    transition: 1s;
+}
+/* ////////////////////////////////////////////// */
+.page3-parent{
+width: 100%;  height: 100vh;
+background-color: rgb(11, 41, 11);
+text-align: center;
+}
+.page3-h{
+    font-size: 40;
+    letter-spacing: 1px;
+    line-height: 2;
+    text-align: center;
+    margin-top: 50;
+    color: #fff;
+}
+.page3-contaner{
+    width: 80%;  height: 80vh;
+    margin: auto;
+    overflow: auto;
+}
+.page3-div1{
+     position: relative;
+    width: 30%;  height: 40%;
+    float: left;
+    border: 2px  solid  rgb(250, 255, 117);
+    margin-top: 40px;
+    margin-right: 36;
+    background-position: 12;
+}
+.page3-overflow{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.422);
+    top: 0;
+    left: 0;
+    width: 100%; height: 100%;
+    opacity: 0;
+}
+.page3-text{
+  color: #fff;
+  
+}
+.page3-h2{
+     margin-top: 35px;
+     font-size: 30;
+     letter-spacing: 1;
+}
+.page3-btn{
+    height: 30px;  width: 100px;
+    border-radius: 4px;
+    font-size: 15;
+}
+.page3-btn:hover{
+    background-color: black;
+    color: gold;
+}
+.page3-overflow:hover {
+    opacity: 1;
+}
+/* /////////////////////////////////////////////////////// */
+.page4-parent{
+    width: 100%; height: 100vh;
+}
+.page4-h{
+    color: black;
+}
+.page4-countaner{
+ width: 90%;  height: 80vh;
+    margin: auto;
+    overflow: auto;
+}
+.page4-div1{
+    position: relative;
+     width: 30%;  height: 40%;
+    float: left;
+    border: 2px  solid  rgb(84, 68, 152);
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-right: 40;
+}
+.page4-i{
+    float: left;
+    margin: 5 0 0 12;
+    font-size: 25;
+}
+.page4-h2{
+    margin: 25px 50;
+     font-size: 25;
+     letter-spacing: 1;
+     color: rgb(84, 68, 152);
+}
+.page4-p{
+    letter-spacing: 1;
+    margin: 10px 50px;
+}
+.page4-div1::after{
+     content:" ";
+    position: absolute;
+width: 0;  height: 0;
+top: 0;
+left: 0;
+background-color: rgba(110, 59, 187, 0.232);
+}
+.page4-div1:hover::after{
+      width: 100%; height: 100%;
+    transition: 1s;
+}
+/* /////////////////////////////////////////////////////////////////// */
+.page5-parent{
+    width: 100%;  height: 100vh;
+}
+.page5-h2{
+ font-size: 40;
+    letter-spacing: 1px;
+    line-height: 2;
+    margin-left: 80;
+    margin-top: 20;
+}
+.page5-hr{
+  height: 5px; width: 100px;
+  background-color: black;
+  float: left;
+  margin-left: 80;
+  
+}
+.page5-text{
+     width: 60%;  height: 80%;
+    float: left;
+}
+.page5-p{
+    margin-left: 80;
+    word-spacing: 1;
+    margin-top: 60;
+    color: gray;
+}
+h5{
+    margin-top: 50;
+    margin-left: 90;
+}
+.page5-countaner{
+    width: 40%;  height: 90%;
+    float: left;
+}
+.page5-img{
+    background-image: url(../photo/WhatsApp\ Image\ 2026-04-13\ at\ 3.33.55\ PM\ \(4\).jpeg);
+    width: 65%; height: 90%;
+    background-size: cover;
+    margin: 20 10%
+}
+.page5-icon{
+    margin: 0 200;
+}
+.icon1{
+    width: 15px; height: 15px;
+    border-radius: 50%;
+    border: 2px solid rgb(0, 0, 0);
+    float: left;
+    margin-left: 5;
+    background-color: rgb(46, 143, 46)
+}
+.icon2{
+    background-color: #fff;
+}
+.icon2:hover{
+    background-color: rgb(74, 214, 74);
+}
+/* ///////////////////////////////////////////////////////////////////////////////////////////////// */
+.stats-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../photo/WhatsApp\ Image\ 2026-04-13\ at\ 4.48.18\ PM.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 80px 0;
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+}
+.container {
+    display: flex;
+    justify-content: space-around; 
+    flex-wrap: wrap; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.stat-item {
+    padding: 20px;
+    flex: 1;
+    min-width: 200px; 
+}
+.stat-item .icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #a29bfe; 
+}
+.stat-item h2 {
+    font-size: 35px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+.stat-item p {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////// */
+.page6-parent{
+    width: 100%;  height: 100vh;
+}
+.page6-h{
+    color: black;
+    margin-top: 100;
+}
+.page6-contaner{
+    width: 75%;  height: 80vh;
+    margin: auto;
+    margin-top: 50;
+}
+.page6-div1{
+    position: relative;
+    width: 30%; height: 75%;
+    border: 3px solid rgb(189, 191, 44);
+    border-radius: 10px;
+    float: left;
+    text-align: center;
+    margin-left: 25px;
+}
+.page6-h2{
+margin: 40px 110px;
+}
+.page6-div1in{
+    width: 100px; height: 100px;
+    border: 2px solid rgb(255, 240, 29);
+    border-radius: 50%;
+    margin: auto;
+}
+.div1in-h2{
+    margin: auto;
+    margin-top: 15px;
+}
+.div1in-h4{
+    margin-top: 25;
+}
+.div1in-btn{
+    width: 150px; height: 30px;
+    margin-top: 18px;
+    border-radius: 12px;
+}
+.div1in-btn:hover{
+    background-color: rgb(23, 55, 23);
+    color: rgb(244, 148, 214);
+}
+.page6-div1::after{
+     content:" ";
+    position: absolute;
+width: 100%;  height: 0;
+top: 0;
+left: 0;
+background-color: rgba(79, 71, 21, 0.232);
+z-index: -5;
+}
+.page6-div1:hover::after{
+    width: 100%; height: 100%;
+    transition: 1s;
+}
+/* ///////////////////////////////////////////////////////////////////// */
+body { font-family: sans-serif; margin: 0; }
+.team-banner {
+    background-image: url(../photo/WhatsApp\ Image\ 2026-04-13\ at\ 3.30.46\ PM.jpeg); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 300px;
+    align-items: center;
+    color: white;
+    position: relative;
+}
+
+.overlay {
+    display: flex;
+    gap: 50px;
+    background: rgba(0, 0, 0, 0.3); 
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+.member {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.member img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+    border: 2px solid white;
+}
+/* ///////////////////////////////////////////////////////////////////////////////////// */
+.page7-parent{
+    width: 100%; height: 100vh;
+}
+.page7-contaner{
+    width: 80%;  height: 60%;
+    margin: 40px auto;
+}
+.page7-div1{
+    width: 30%; height: 85%;
+    border: 3px solid rgb(70, 113, 170);
+    text-align: center;
+    position: relative;
+    float: left;
+    margin-left: 28;
+    background-color: rgba(128, 128, 128, 0.671);
+}
+.page7-div1::after{
+    content: "";
+    position: absolute;
+    width: 100%; height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgba(12, 15, 14, 0.419);
+}
+.page7-div1:hover::after{
+    width: 100%; height: 100%;
+    transition: 1s;
+}
+.page7-img1{
+    position: relative;
+    width: 80%; height: 65%;
+    margin: 20 auto
+}
+.page7-overlay{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.364);
+     width: 100%; height: 100%;
+    left:0; 
+    top: 0;
+    visibility: hidden;
+}
+.page7-div1:hover .page7-overlay{
+    visibility: visible;
+}
+.page7-h2{
+    margin: 15 0;
+}
+.page7-overlay a{
+    width: 40px; height: 40px;
+    display: block;
+    background-color:rgb(90, 100, 164);
+    font-size: 20;
+    margin-left: auto;
+}
+.page7-overlay a i{
+    line-height: 40px;
+}
+/* ///////////////////////////////////////////////////////////////////////////////////////////// */
+.page8-parent{
+    width: 100%; height: 100vh;
+}
+.page8-contaner{
+    width: 80%; height: 70%;
+    margin: 30 auto;
+}
+.page8-div1{
+    width: 30%;  height: 100%;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    float: left;
+    margin: 0 18px;
+}
+.page8-img1{ 
+    position: relative;
+    width: 70%; height: 50%;
+    border-radius: 8px;
+    margin: 20 auto;
+    background-image: url(../photo/WhatsApp\ Image\ 2026-04-17\ at\ 6.33.26\ PM\ \(2\).jpeg);
+    background-size: cover;
+    z-index: 10;
+}
+.page8-h4{
+    display: inline;
+    margin-left: 10;
+}
+.page8-h2{
+    margin: 15px 0;
+}
+.page8-p{
+    margin: 15px 0;
+}
+.page8-a{
+    color: rgb(85, 15, 138);
+}
+.page8-div1::after{
+    content: " ";
+    position: absolute;
+    width: 100%; height: 0;
+    top: 0;
+    left: 0;
+    background-color: #a29bfe6b;
+}
+.page8-div1:hover::after{
+    width: 100%; height: 100%;
+    transition: 1s;
+}
+.page8-img2{
+    background-image: url(../photo/WhatsApp\ Image\ 2026-04-17\ at\ 6.33.26\ PM\ \(1\).jpeg);
+}
+.page8-img3{
+    background-image: url(../photo/WhatsApp\ Image\ 2026-04-17\ at\ 6.33.26\ PM.jpeg);
+}
+.page8-i{
+    color: #a29bfe;
+    margin: 0 5;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.page9-parent{
+    width: 100%;  height: 50vh;
+    background-color: #a29bfe;
+    text-align: center;
+}
+.page9-img{
+    width: 20%; height: 60%;
+    background-image: url(../photo/WhatsApp\ Image\ 2026-04-17\ at\ 6.33.25\ PM.jpeg);
+    background-size: cover;
+    margin: auto;
+    border-radius: 15px;
+}
+.page9-i{
+    font-size: 40;
+    margin: 15px 5px;
+}
